@@ -1,0 +1,46 @@
+.contact-form {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  display: block;
+  width: 100%;
+  padding: 12px 0;
+  font-size: 15px;
+  font-family: 'Work Sans', sans-serif;
+  border: none;
+  border-bottom: 2px solid #d4c9b8;
+  background: transparent;
+  color: #2c1e10;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-bottom-color: #c4723a;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #a89880;
+}
+
+.contact-form select {
+  color: #a89880;
+  cursor: pointer;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form .btn-warm {
+  width: 100%;
+  margin-top: 8px;
+}
